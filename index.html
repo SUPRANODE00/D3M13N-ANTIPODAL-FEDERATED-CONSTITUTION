@@ -131,6 +131,50 @@
 only the intersection count crosses.</div>
   </div>
 
+  <h2>The Prospect Government</h2>
+  <p>The government facing forward: a prospect drawn honestly enough
+  that the climb can be checked against the drawing.</p>
+  <div class="grid">
+    <div class="card"><b>Accession</b><br>A node accedes by consent,
+      renewed per epoch, witnessed by its neighborhood. Its −Z root
+      is never requested. Silence is not a vote.</div>
+    <div class="card"><b>Opposition Rotation</b><br>The Adversary is
+      staffed, not tolerated: epoch term, witnessed lot, cooling-off
+      from executive and judicial office. An opposition that rotates
+      remains a function of the constitution.</div>
+    <div class="card"><b>Database Tribunal</b><br>The ledger may count
+      the ships; it may never name them. Three sit in judgment —
+      witness, adversary, and a juror from the complainant's
+      antipode — and remedies are structural: TTL cut, salt rotated,
+      query shape forbidden, practice rolled back.</div>
+    <div class="card"><b>Sunset Review</b><br>Emergency shadow-buffers
+      expire on TTL unless corroborated at threshold, renewed once
+      only, with the Adversary's countersignature.</div>
+    <div class="card"><b>Precedent Office</b><br>Code-discovery by
+      phenotype, never genotype: pattern, language, path, license —
+      snippet only where license permits, else witness or silence.
+      Uncited synthesis is advisory only. Retained instruments:
+      GitHub Search, Phind, Grep.app, Sourcegraph, Perplexity Pro,
+      Stack Overflow, DuckDuckGo, Google (FAQ-only).</div>
+    <div class="card"><b>Fork Rights</b><br>Any pair may secede at an
+      epoch boundary, no permission, no pursuit. A constitution that
+      cannot be left is a cage with good typography.</div>
+  </div>
+  <p class="chain">symbol → ALife → dialect → binary · RATIFY ordinary
+  ≥2/3 seats × 2 epochs · structural ≥3/4 × 3 · unamendable:
+  NO_ROOT_Z, OPPOSITION</p>
+  <div class="panel">
+    <label>Antipodal-pair seats for the amendment:
+      <span id="seatsVal">7</span> of 9</label>
+    <input type="range" id="seats" min="0" max="9" value="7">
+    <label>Epochs sustained: <span id="epochsVal">2</span></label>
+    <input type="range" id="epochs" min="0" max="4" value="2">
+    <button id="ratify">Test ratification (ordinary)</button>
+    <button id="ratifyS" class="alt">Test ratification (structural)</button>
+    <div id="rout">Simulated. Ratification counts pairs, never their
+private reasoning.</div>
+  </div>
+
   <h2>Loop 5 — The Final Equilibrium</h2>
   <p>Government and adversary, database and citizen, pole and duplicated
   pole, node and minus twin: the constitution binds each pair so that
@@ -202,6 +246,20 @@ only the intersection count crosses.</div>
         seen[key]=1;triggers++;queue.push([name,q[1]*0.5,q[2]+1]);});}
     out.textContent='5-node cascade: '+triggers+' triggers, then silence.\n'+
       'Seen-set + decay + epoch/TTL ended it. Coordinator: none. (Loop 4 clause holds.)';};
+  var seats=document.getElementById('seats'),epochs=document.getElementById('epochs'),
+      rout=document.getElementById('rout');
+  function rsync(){document.getElementById('seatsVal').textContent=seats.value;
+    document.getElementById('epochsVal').textContent=epochs.value;}
+  seats.oninput=epochs.oninput=rsync;rsync();
+  function ratify(kind){
+    var share=+seats.value/9,ep=+epochs.value;
+    var ok=kind==='ordinary'?(share>=2/3&&ep>=2):(share>=3/4&&ep>=3);
+    rout.textContent=kind+' amendment: '+seats.value+'/9 seats x '+ep+' epochs -> '+
+      (ok?'RATIFIED. Opposed in the open, agreed by intersecting supermajority.'
+         :'NOT ratified. The chart is redrawn only when the tides agree.')+
+      '\nUnamendable either way: NO_ROOT_Z, OPPOSITION.';}
+  document.getElementById('ratify').onclick=function(){ratify('ordinary');};
+  document.getElementById('ratifyS').onclick=function(){ratify('structural');};
 })();
 </script>
 </body>
