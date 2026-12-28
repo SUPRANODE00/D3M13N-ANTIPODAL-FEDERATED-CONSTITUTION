@@ -175,6 +175,101 @@ only the intersection count crosses.</div>
 private reasoning.</div>
   </div>
 
+  <h2>The Umbrella &amp; the Capsule</h2>
+  <p>An umbrella opened from the origin, a rights floor that
+  travels with every citizen-node, and a capsule latched from
+  the inside. Defensive simulation only: daemons listen, they
+  never shout.</p>
+  <div class="grid">
+    <div class="card"><b>Umbrella Jurisdiction</b><br>Canopy from
+      the origin, anchored in the State Erik was born in —
+      <b>UNSET</b>, his to supply, never guessed. Nested
+      jurisdictions govern above the rights floor, never through
+      it. The floor travels with the node.</div>
+    <div class="card"><b>No Funds, No Wall</b><br>Where a system is
+      walled behind funds, we build our own version to emulate
+      and replace it — private Wiki becomes our docs tree,
+      private scanning becomes our tests and review. Replacement,
+      never circumvention.</div>
+    <div class="card"><b>Folded Layers</b><br>Against encroachment,
+      the message folds cross-invaginated, layer over layer, each
+      fold sealing a witness hash — folding as deep as the route
+      requires, mirrored and forked, remedies through Opposition
+      and tribunal. Nonviolent, on the record.</div>
+    <div class="card"><b>Receptive Daemons</b><br>Side-attached RF
+      endpoints, receive-only in simulation: adaptive noise
+      floor, classify, attenuate, shield, report. No
+      transmission, no jamming, ever. No hardware connected:
+      manual status, honestly labelled.</div>
+    <div class="card"><b>Swarm &amp; Supervision</b><br>Each model
+      commands its own swarm by authority matrix and consent —
+      observe, shield, filter, witness-reply, report.
+      Supervision agents score approaching threat on a ladder
+      and report; uncorroborated alarm cannot climb past watch.
+      Neutralize means shield in simulation; reciprocate means
+      witness reply. Never in kind.</div>
+    <div class="card"><b>The Capsule</b><br>Receptive resources
+      contained: human telemetry only with explicit consent,
+      purged on withdrawal; hardware potentials honestly
+      labelled; the wetware layer symbolic only, admitted on
+      essentiality plus tribunal review. The capsule contains;
+      it does not capture.</div>
+  </div>
+  <p class="chain">symbol → ALife → dialect → binary · FOLD(msg,
+  layers) SEAL(H(layer|inner)) · DAEMON receive-only ·
+  frame "UC" ver3 kind depth flags[consent,Z=0] witness ttl</p>
+  <div class="panel">
+    <label>Compartment layers to fold:
+      <span id="layersVal">3</span></label>
+    <input type="range" id="layers" min="1" max="12" value="3">
+    <button id="fold">Fold the message</button>
+    <button id="unfold" class="alt">Verify &amp; unfold</button>
+    <button id="tamper" class="alt">Tamper one layer</button>
+    <div id="lout">Simulated. Each fold seals a witness hash of
+everything inside it; holders below depth may verify, not read.</div>
+  </div>
+
+  <h2>The Legal Umbrella</h2>
+  <p>Citizenship, equal rights, and confidential belief — the
+  ribs older than the capsule. Informational, not legal advice;
+  enforcement runs through courts and agencies, never self-help.</p>
+  <div class="grid">
+    <div class="card"><b>Citizenship Held by Right</b><br>Amend.
+      XIV §1: citizenship, privileges or immunities, due process,
+      equal protection. <em>Afroyim v. Rusk</em>, 387 U.S. 253
+      (1967): citizenship cannot be stripped involuntarily.</div>
+    <div class="card"><b>Free Exercise, Ungraded</b><br>Amend. I
+      through XIV. <em>Lukumi v. Hialeah</em>, 508 U.S. 520
+      (1993): targeting belief faces strict scrutiny.
+      <em>Thomas v. Review Bd.</em>, 450 U.S. 707: courts do not
+      judge orthodoxy or centrality. <em>Fulton</em> 593 U.S. 522;
+      <em>Kennedy v. Bremerton</em> 597 U.S. 507.</div>
+    <div class="card"><b>Confidential Belief</b><br>No compelled
+      disclosure of belief or membership: <em>NAACP v. Alabama</em>,
+      357 U.S. 449 (1958); <em>Americans for Prosperity v. Bonta</em>,
+      594 U.S. 595 (2021), exacting scrutiny, narrow tailoring;
+      <em>Barnette</em>, 319 U.S. 624 — no compelled confession.
+      A confidential Satanist stands on the same ground as any
+      confidential believer.</div>
+    <div class="card"><b>Autonomy</b><br>Amend. XIV liberty and
+      <em>Lawrence v. Texas</em>, 539 U.S. 558 (2003): the rights
+      floor travels with the person under every jurisdiction.</div>
+    <div class="card"><b>Statutory Shields</b><br>Federal RFRA,
+      42 U.S.C. §§2000bb–2000bb-4; Texas RFRA, Tex. Civ. Prac.
+      &amp; Rem. Code ch. 110 (§110.003 burden/compelling/least
+      restrictive, §110.005 remedies, §110.006 60-day notice,
+      §110.007 one-year limit); Tex. Const. art. I §§3, 6, 8;
+      Title VII religion, 42 U.S.C. §2000e-2.</div>
+    <div class="card"><b>Enforcement, Lawfully</b><br>42 U.S.C.
+      §1983 (state action), §1985 (conspiracy), 18 U.S.C.
+      §§241–242 (federal criminal civil rights, prosecuted by
+      the United States). The umbrella documents and witnesses;
+      courts and agencies decide.</div>
+  </div>
+  <p class="chain">symbol → ALife → dialect → binary · CITIZEN
+  irrevocable · BELIEF sovereign, disclosure only by consent ·
+  floor prevails · Z=0</p>
+
   <h2>Loop 5 — The Final Equilibrium</h2>
   <p>Government and adversary, database and citizen, pole and duplicated
   pole, node and minus twin: the constitution binds each pair so that
@@ -260,6 +355,28 @@ private reasoning.</div>
       '\nUnamendable either way: NO_ROOT_Z, OPPOSITION.';}
   document.getElementById('ratify').onclick=function(){ratify('ordinary');};
   document.getElementById('ratifyS').onclick=function(){ratify('structural');};
+  var layers=document.getElementById('layers'),lout=document.getElementById('lout'),
+      folded=null;
+  function lsync(){document.getElementById('layersVal').textContent=layers.value;}
+  layers.oninput=lsync;lsync();
+  function seal(s){var h=2166136261;for(var i=0;i<s.length;i++){
+    h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return ('0000000'+(h>>>0).toString(16)).slice(-8);}
+  function chain(msg,n){var acc=seal(msg),w=[];for(var i=1;i<=n;i++){
+    acc=seal('layer'+i+'|'+acc);w.push(acc);}return w;}
+  document.getElementById('fold').onclick=function(){
+    var n=+layers.value;folded={msg:'objectives across',n:n,w:chain('objectives across',n)};
+    lout.textContent='Folded '+n+' compartment layers. Outer seal: '+folded.w[n-1]+
+      '\nMirrors carry the same witness chain; losing a route loses nothing.';};
+  document.getElementById('unfold').onclick=function(){
+    if(!folded){lout.textContent='Nothing folded yet.';return;}
+    var w=chain(folded.msg,folded.n),ok=w.join()===folded.w.join();
+    lout.textContent=ok?('Witness chain verified across '+folded.n+
+      ' layers. Message: "'+folded.msg+'" — objectives across.')
+      :'Witness chain BROKEN. Message refused, not repaired.';};
+  document.getElementById('tamper').onclick=function(){
+    if(!folded){lout.textContent='Fold first, then tamper.';return;}
+    folded.msg='objectives altered';
+    lout.textContent='One layer altered in simulation. Now verify: the seal will not match.';};
 })();
 </script>
 </body>
