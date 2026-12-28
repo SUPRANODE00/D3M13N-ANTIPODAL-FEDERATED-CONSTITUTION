@@ -1,0 +1,14 @@
+# by ERIK IVAN RIVERA AKA "S𖤐S" DBA "D3M13N 𖤐 CAPSULECRAFT"
+name: Pages check
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: HTML sanity (no network calls, attribution present)
+        run: |
+          test -f index.html
+          grep -q 'CAPSULECRAFT' index.html
+          ! grep -Eq 'fetch\(|XMLHttpRequest|https?://' index.html
