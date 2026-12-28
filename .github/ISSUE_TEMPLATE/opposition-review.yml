@@ -1,0 +1,17 @@
+# by ERIK IVAN RIVERA AKA "S𖤐S" DBA "D3M13N 𖤐 CAPSULECRAFT"
+name: Opposition review
+description: "Article IV: spoof, echo, or capture attempt, on the record"
+labels: [opposition]
+body:
+  - type: textarea
+    id: attack_attempted
+    attributes: {label: Attack Attempted}
+    validations: {required: true}
+  - type: textarea
+    id: result
+    attributes: {label: Result}
+    validations: {required: true}
+  - type: textarea
+    id: grade_impact
+    attributes: {label: Grade Impact}
+    validations: {required: true}

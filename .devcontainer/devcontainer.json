@@ -1,0 +1,6 @@
+{
+  "name": "antipodal-federated-constitution",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "customizations": {"vscode": {"extensions": ["ms-python.python"]}},
+  "postCreateCommand": "python3 --version"
+}

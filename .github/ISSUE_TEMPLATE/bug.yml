@@ -1,0 +1,17 @@
+# by ERIK IVAN RIVERA AKA "S𖤐S" DBA "D3M13N 𖤐 CAPSULECRAFT"
+name: Bug report
+description: "Simulator, frame codec, or Page defect"
+labels: [bug]
+body:
+  - type: textarea
+    id: what_happened
+    attributes: {label: What Happened}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: Expected}
+    validations: {required: true}
+  - type: textarea
+    id: reproduce
+    attributes: {label: Reproduce}
+    validations: {required: true}

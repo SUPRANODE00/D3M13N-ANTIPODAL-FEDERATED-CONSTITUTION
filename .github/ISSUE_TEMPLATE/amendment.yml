@@ -1,0 +1,21 @@
+# by ERIK IVAN RIVERA AKA "S𖤐S" DBA "D3M13N 𖤐 CAPSULECRAFT"
+name: Constitution amendment proposal
+description: "Article X: commit, oppose, ratify by epoch"
+labels: [amendment]
+body:
+  - type: textarea
+    id: article
+    attributes: {label: Article}
+    validations: {required: true}
+  - type: textarea
+    id: proposed_change
+    attributes: {label: Proposed Change}
+    validations: {required: true}
+  - type: textarea
+    id: undo_delta
+    attributes: {label: Undo Delta}
+    validations: {required: true}
+  - type: textarea
+    id: opposition_case
+    attributes: {label: Opposition Case}
+    validations: {required: true}

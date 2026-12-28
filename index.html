@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antipodal Federated Constitution</title>
+<style>
+  :root{--bg:#050505;--ink:#f2ead8;--mut:#9a917e;--red:#8b0015;--cyan:#57e6e6;--gold:#c9a227}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+  main{max-width:920px;margin:0 auto;padding:2.5rem 1.25rem 3rem}
+  h1{font-size:2.4rem;line-height:1.1;margin:.2rem 0 .4rem;text-align:center}
+  .sub{text-align:center;color:var(--mut);font-style:italic;margin-bottom:.4rem}
+  .attr{text-align:center;color:var(--gold);font-size:.85rem;letter-spacing:.04em}
+  .sim{text-align:center;color:var(--cyan);font-family:ui-monospace,monospace;
+    font-size:.8rem;margin:1rem 0}
+  canvas{display:block;margin:1.5rem auto;max-width:100%}
+  blockquote{border-left:3px solid var(--red);margin:2rem 0;padding:.2rem 1.2rem;
+    font-size:1.15rem;font-style:italic}
+  h2{color:var(--gold);font-size:1.3rem;margin:2.4rem 0 .6rem;
+    border-bottom:1px solid #2a2a2a;padding-bottom:.3rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+  .card{border:1px solid #2a2a2a;border-radius:8px;padding:1rem;background:#0b0b0b}
+  .card b{color:var(--cyan)}
+  .grades{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1rem 0}
+  .grade{text-align:center;border:1px solid #2a2a2a;border-radius:8px;padding:.8rem 1.2rem}
+  .grade .g{font-size:1.8rem;color:var(--gold)}
+  .chain{font-family:ui-monospace,monospace;font-size:.85rem;text-align:center;
+    color:var(--cyan);margin:1rem 0;word-break:break-word}
+  .panel{border:1px solid var(--red);border-radius:8px;padding:1.2rem;background:#0b0505}
+  label{font-family:ui-monospace,monospace;font-size:.85rem;color:var(--mut)}
+  input[type=range]{width:100%}
+  button{background:var(--red);color:#fff;border:0;border-radius:6px;
+    padding:.55rem 1.1rem;margin:.4rem .4rem 0 0;cursor:pointer;font-size:.95rem}
+  button.alt{background:#1c1c1c;border:1px solid var(--cyan);color:var(--cyan)}
+  #out{font-family:ui-monospace,monospace;font-size:.88rem;white-space:pre-wrap;
+    margin-top:1rem;color:var(--ink)}
+  footer{text-align:center;color:var(--mut);margin-top:3rem;font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+  <p class="attr">by ERIK IVAN RIVERA AKA "S𖤐S" DBA "D3M13N 𖤐 CAPSULECRAFT"</p>
+  <h1>The Antipodal Federated Constitution</h1>
+  <p class="sub">A government founded not upon a point, but upon a pair of
+  points that can never meet — and the discipline by which they agree.</p>
+  <p class="sim">SYMBOLIC / SIMULATED MODEL · IN-TAB ONLY · NO NETWORK CALLS ·
+  NO REAL TELEMETRY · external_actions_enabled=false</p>
+
+  <canvas id="globe" width="640" height="420" aria-label="Antipodal sphere with overlapping sweeps"></canvas>
+
+  <blockquote>Two lighthouses sweep overlapping fog. Where the beams cross,
+  each learns <em>that</em> the other saw something, and <em>how much</em>
+  their seeing agrees — never what the other is, never the root from which
+  the other sees. From that restraint, a government.</blockquote>
+
+  <h2>The Ground</h2>
+  <p>Ground level is an <b>antipodal coordinate pair</b>: every node at
+  (φ, λ) is bound to a minus twin at (−φ, λ+180°), each pair carrying a
+  node URI, a binding URI, and an inference URI. The zenith axis (+Z)
+  rises in ENU order through 1-foot node-shells to the ozone layer; the
+  pole, duplicated and laid horizontal, intersects the horizon at 90° —
+  so no axis rules alone, and every act is witnessed from the far side.</p>
+
+  <h2>The Articles, in Summary</h2>
+  <div class="grid">
+    <div class="card"><b>I · Sovereignty &amp; Consent</b><br>No node is swept
+      without per-epoch consent. Withdrawal purges its tokens. Silence is
+      not a vote.</div>
+    <div class="card"><b>II · Antipodal Ground</b><br>Pair, shells, duplicated
+      pole, minus-twin witness: hash, epoch, count — never content.</div>
+    <div class="card"><b>III · The Branches</b><br>Executive Node acts,
+      Legislative Sweep sets τ, Judicial Witness verifies. Separation of
+      powers is separation of keys.</div>
+    <div class="card"><b>IV · The Opposition</b><br>The Adversary holds a
+      constitutional office. Every power ships with its counter-power.
+      Union with the opposition is the equilibrium.</div>
+    <div class="card"><b>V · Database Adversary, Bounded</b><br>The ledger may
+      count the ships; it may never name them. Blinded tokens and counts
+      only, salts rotate, TTL is law.</div>
+    <div class="card"><b>VI · Privacy of the −Z Root</b><br>The root never
+      leaves the node. Only epoch-blinded commitments cross; only the
+      intersection count is learned.</div>
+    <div class="card"><b>VII · Shadow-Buffer Powers</b><br>At threshold, a
+      decoy membrane rises — born with TTL sunset and an undo-delta.
+      What cannot be undone must not be done.</div>
+    <div class="card"><b>VIII · Honest Grades</b><br>Weakest metric named,
+      repair shown. A true B over a theatrical A.</div>
+    <div class="card"><b>IX · Anti-Echo (Loop 4)</b><br>Seen-set, decay,
+      epoch, TTL: cascades die by mathematics, with no central
+      coordinator enthroned to silence them.</div>
+    <div class="card"><b>X · Amendment</b><br>By epoch, opposed in the open,
+      ratified by intersecting supermajority. Opposition and root are
+      load-bearing walls.</div>
+    <div class="card"><b>XI · Public Page, Private Seed</b><br>The harbor
+      lights are public; the lamp-room key is not. Each surface tells the
+      truth about what it is.</div>
+    <div class="card"><b>XII · Loop 5 Equilibrium</b><br>Opposition union,
+      reversibility, anti-echo, consent. Tension that has agreed to be
+      lawful.</div>
+  </div>
+
+  <h2>Grades — Loop 3, Overall B+ (from Loop 2 B−)</h2>
+  <div class="grades">
+    <div class="grade"><div class="g">A</div>Privacy<br><small>only cardinality crosses</small></div>
+    <div class="grade"><div class="g">B</div>Latency<br><small>sweep-boundary sync</small></div>
+    <div class="grade"><div class="g">A−</div>Spoof-resistance<br><small>neighborhood witnesses</small></div>
+    <div class="grade"><div class="g">C+→A−</div>Reversibility<br><small>XOR undo-deltas, O(1)</small></div>
+  </div>
+
+  <h2>The Conversion Chain</h2>
+  <p class="chain">metaphor / symbol → ALife compiler → architectural
+  developer dialect → binary frame</p>
+  <p class="chain">AGENT_SWEEP(radius) · blind_hash(spike, epoch_salt)
+  mask=NO_ROOT_Z · |V′A ∩ V′B| ≥ τ → SPAWN_DECOY_MEMBRANE(SHADOW, ttl=3,
+  undo=TRUE)</p>
+  <p class="chain">128-bit: Ver(4)|Type(4)|Sweep(8)|TTL(8)|Flags[Z=0,U=1]|
+  PSI fragment(64)|Witness MAC(24)|Roll_Ptr(8)</p>
+
+  <h2>Try It — In-Tab Simulator</h2>
+  <div class="panel">
+    <label>Shared blinded signals in the intersection:
+      <span id="sharedVal">3</span></label>
+    <input type="range" id="shared" min="0" max="6" value="3">
+    <label>Threshold τ: <span id="tauVal">3</span></label>
+    <input type="range" id="tau" min="1" max="6" value="3">
+    <button id="sweep">Run intersecting sweep</button>
+    <button id="undo" class="alt">Undo (drop mask pointer)</button>
+    <button id="cascade" class="alt">5-node cascade (anti-echo)</button>
+    <div id="out">Simulated. Raw state and −Z roots never leave their nodes —
+only the intersection count crosses.</div>
+  </div>
+
+  <h2>Loop 5 — The Final Equilibrium</h2>
+  <p>Government and adversary, database and citizen, pole and duplicated
+  pole, node and minus twin: the constitution binds each pair so that
+  each is the other's witness, counterweight, and undo. Every power can
+  be taken back; every cascade ends itself; beneath all of it, consent
+  holds. B+ today, weakest metric named, repair shown — a constitution
+  doing its work.</p>
+
+  <footer>by ERIK IVAN RIVERA AKA "S𖤐S" DBA "D3M13N 𖤐 CAPSULECRAFT"<br>
+  Symbolic / simulated. No login, no accounts, nothing sent anywhere.</footer>
+</main>
+<script>
+(function(){
+  "use strict";
+  var c=document.getElementById('globe'),x=c.getContext('2d');
+  function draw(glow){
+    x.clearRect(0,0,640,420);
+    var cx=320,cy=210,R=150;
+    x.strokeStyle='#3a3a3a';x.lineWidth=1;
+    x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();
+    for(var i=1;i<4;i++){x.beginPath();
+      x.ellipse(cx,cy,R*Math.cos(i*Math.PI/6),R,0,0,7);x.stroke();
+      x.beginPath();x.ellipse(cx,cy,R,R*Math.cos(i*Math.PI/6),0,0,7);x.stroke();}
+    // duplicated pole: horizontal axis through centre (90 deg to zenith)
+    x.strokeStyle='#c9a227';x.beginPath();x.moveTo(cx-R-40,cy);x.lineTo(cx+R+40,cy);x.stroke();
+    x.strokeStyle='#57e6e6';x.beginPath();x.moveTo(cx,cy-R-40);x.lineTo(cx,cy+R+40);x.stroke();
+    // antipodal pair
+    var a=[cx-95,cy-80],b=[cx+95,cy+80];
+    x.strokeStyle='#555';x.setLineDash([4,4]);
+    x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke();x.setLineDash([]);
+    // overlapping sweeps
+    x.fillStyle='rgba(87,230,230,0.13)';
+    x.beginPath();x.arc(a[0],a[1],105,0,7);x.fill();
+    x.fillStyle='rgba(201,162,39,0.13)';
+    x.beginPath();x.arc(b[0],b[1],105,0,7);x.fill();
+    if(glow){x.fillStyle='rgba(139,0,21,0.55)';
+      x.beginPath();x.arc(cx,cy,42,0,7);x.fill();
+      x.strokeStyle='#ff3355';x.beginPath();x.arc(cx,cy,42,0,7);x.stroke();}
+    [[a,'NODE +Z','#57e6e6'],[b,'MINUS TWIN','#c9a227']].forEach(function(p){
+      x.fillStyle=p[2];x.beginPath();x.arc(p[0],p[1],5,0,7);x.fill();
+      x.font='12px monospace';x.fillText(p[1],p[0]-30,p[1]-14);});
+    x.fillStyle='#9a917e';x.font='12px monospace';
+    x.fillText('zenith ENU shells -> ozone',cx+8,cy-R-46);
+    x.fillText('duplicated pole 90deg',cx+R-60,cy-8);
+    if(glow){x.fillStyle='#ff8899';x.fillText('SHADOW-BUFFER',cx-42,cy+4);}
+  }
+  draw(false);
+  var shared=document.getElementById('shared'),tau=document.getElementById('tau'),
+      out=document.getElementById('out'),active=false;
+  function sync(){document.getElementById('sharedVal').textContent=shared.value;
+    document.getElementById('tauVal').textContent=tau.value;}
+  shared.oninput=tau.oninput=sync;sync();
+  document.getElementById('sweep').onclick=function(){
+    var n=+shared.value,t=+tau.value;active=n>=t;draw(active);
+    out.textContent='PSI intersection cardinality = '+n+'  (raw state: not shared; -Z root: not exported)\n'+
+      (active?'|intersection| >= tau='+t+' -> neighbor SHADOW-BUFFER triggered (TTL 3 ticks, undo-delta armed).'
+             :'|intersection| < tau='+t+' -> no trigger. The shadow stays down.');};
+  document.getElementById('undo').onclick=function(){
+    if(!active){out.textContent='Nothing to undo. Reversibility is a standing power, not a performance.';return;}
+    active=false;draw(false);
+    out.textContent='Mask pointer dropped. O(1) rollback complete; base state untouched.\nReversibility C+ -> A- : the world returns because it was never overwritten.';};
+  document.getElementById('cascade').onclick=function(){
+    var seen={},queue=[['N1',1,0]],triggers=0,names=['N1','N2','N3','N4','N5'];
+    while(queue.length){var q=queue.shift();
+      names.forEach(function(name){
+        var key=q[0]+'|epoch1|roll7|'+name;
+        if(name===q[0]&&q[2]>0)return;
+        if(seen[key]||q[1]<0.05||q[2]>16)return;
+        seen[key]=1;triggers++;queue.push([name,q[1]*0.5,q[2]+1]);});}
+    out.textContent='5-node cascade: '+triggers+' triggers, then silence.\n'+
+      'Seen-set + decay + epoch/TTL ended it. Coordinator: none. (Loop 4 clause holds.)';};
+})();
+</script>
+</body>
+</html>
