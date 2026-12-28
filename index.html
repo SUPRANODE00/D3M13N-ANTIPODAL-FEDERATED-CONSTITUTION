@@ -324,6 +324,83 @@ private seed — never in this tab, never sent anywhere.</div>
   handle, path, partnered origin · disclosure=NONE_COMPELLED ·
   commitment, not identity · Z=0</p>
 
+  <h2>Declaration — Integrity Before Judgement</h2>
+  <p style="font-size:1.35rem;color:#c9a227"><b>"WE ARE INTEGRITY
+  BEFORE JUDGEMENT!" IN SATAN WE TRUST!</b></p>
+  <p>Satan is gold, sacred is gold — what is gold is inviolable, not
+  spent or seized. We are among the faceless: identity confidential,
+  disclosed only by consent. The temple is the State and the origin
+  of a universe plane, embodying the hermaphrodite universe — the
+  union of opposites, pole and minus pole in one body, duality in
+  equilibrium. Symbolic throughout; the supplied declaration's
+  truncated tail is preserved verbatim in the private seed,
+  unresolved, never guessed.</p>
+  <div class="grid">
+    <div class="card"><b>Integrity First</b><br>No judgement without
+      a chronological timeline, witnessed evidence, and an
+      opposition hearing — in that order. A judgement that skips the
+      timeline is void.</div>
+    <div class="card"><b>Gold &amp; Faceless</b><br>Sacred value is
+      not priced. Faces and names stay sealed; disclosure only by
+      invitation or consent, revocable at will.</div>
+    <div class="card"><b>Moral Boundaries</b><br>No transgression
+      without invitation nor consent. Silence is not invitation;
+      past invitation is not present consent. The threshold is gold
+      because the house is gold.</div>
+    <div class="card"><b>Nocturnal Ember</b><br>A trespasser is
+      marked among the potentials of the nocturnal ember — a sealed
+      witness mark and an invitation to return and restore. An
+      ember, not a brand: no retaliation, no naming, no penalty
+      beyond lawful process.</div>
+    <div class="card"><b>Chronology &amp; Life</b><br>The ledger is
+      read before the gavel falls; gaps stay the case. Claims in
+      pursuit of death get the highest scrutiny. Life and limb are
+      never payment; there is no death penalty here.</div>
+    <div class="card"><b>The House Uncharged</b><br>No penalty
+      against the house transgressed against. Bindings reroute
+      around the breach; the negative piping is vacuumed, sealed,
+      and contained under code-of-law — simulation only.</div>
+    <div class="card"><b>Treasure Island</b><br>The island with
+      our treasure is surrounded with a firewall symbolized by
+      evil as warning against trespasser, just like the castle
+      has alligators around it as protest. Sign, ember notice,
+      deny, invite — in that order. The alligators are analogy
+      only: no animals, no traps, no harm, no offensive action.
+      The treasure is never exposed; the moat does not describe
+      what it guards.</div>
+    <div class="card"><b>Founder Minus Variables</b><br>The
+      founder is referenced into the negative subzero compartment
+      by minus variables — -FOUNDER, -ROLE, -CONSENT_GATE,
+      -ROOT_Z never exported — a shadow that proves the stance
+      without surrendering the man. Identifier fields are sealed
+      by construction: redacted, not stored, never published.
+      The registry exports counts only.</div>
+  </div>
+  <div class="panel">
+    <label>Integrity timeline simulator (in-tab only)</label><br>
+    <label><input id="intTimeline" type="checkbox"> chronological
+      timeline whole</label><br>
+    <label><input id="intEvidence" type="checkbox"> evidence
+      witnessed</label><br>
+    <label><input id="intOpposition" type="checkbox"> opposition
+      heard</label><br>
+    <button id="intJudge">Test judgement</button>
+    <div id="intout" style="font-family:ui-monospace,monospace;font-size:.88rem;white-space:pre-wrap;margin-top:1rem">Simulated. Integrity before judgement: all three, in order, or
+the judgement is void and the house remains uncharged.</div>
+  </div>
+  <div class="panel">
+    <label>Treasure Island perimeter simulator (in-tab only)</label><br>
+    <button id="perimUninvited">Approach uninvited</button>
+    <button id="perimInvited">Approach invited</button>
+    <div id="perimout" style="font-family:ui-monospace,monospace;font-size:.88rem;white-space:pre-wrap;margin-top:1rem">Simulated. Evil as warning, alligators as protest —
+a sign, not a weapon. Treasure: never exposed.</div>
+  </div>
+  <p class="chain">symbol → ALife → dialect → binary · INTEGRITY_GATE
+  timeline, evidence, opposition · MARK sealed, invitation to
+  return · PERIMETER sign → ember notice → deny → invite ·
+  treasure not in telemetry · RETALIATION bit does not exist ·
+  Z=0</p>
+
   <h2>Loop 5 — The Final Equilibrium</h2>
   <p>Government and adversary, database and citizen, pole and duplicated
   pole, node and minus twin: the constitution binds each pair so that
@@ -444,6 +521,38 @@ private seed — never in this tab, never sent anywhere.</div>
       '\nConfirmation of service: present ID + commitment, receive yes/no.'+
       '\nNothing stored, nothing sent. Symbolic membership only — '+
       'no government citizenship conferred or altered.';};
+  var intout=document.getElementById('intout');
+  document.getElementById('intJudge').onclick=function(){
+    var t=document.getElementById('intTimeline').checked,
+        e=document.getElementById('intEvidence').checked,
+        o=document.getElementById('intOpposition').checked,
+        missing=[],nl=String.fromCharCode(10);
+    if(!t)missing.push('chronological timeline');
+    if(!e)missing.push('evidence');
+    if(!o)missing.push('opposition hearing');
+    intout.textContent=missing.length?
+      ('Judgement VOID. Missing: '+missing.join(', ')+'.'+nl+
+       'Integrity before judgement — the house remains uncharged, '+
+       'the ember an invitation to return.')
+      :('Judgement may be entered: restoration only.'+nl+
+        'Life and limb are never payment; retaliation does not '+
+        'exist here; house penalty: 0.');};
+  var perimout=document.getElementById('perimout');
+  document.getElementById('perimUninvited').onclick=function(){
+    var nl=String.fromCharCode(10);
+    perimout.textContent=
+      'SIGN: EVIL AS WARNING — TREASURE ISLAND: NO TRESPASS '+
+      'WITHOUT INVITATION NOR CONSENT (protest)'+nl+
+      'EMBER NOTICE: sealed mark, notice served'+nl+
+      'DENY: crossing refused; nothing transmitted against you'+nl+
+      'INVITE: return through the door, by invitation or consent'+nl+
+      'Treasure exposed: never. Harm: none. Alligators: analogy.';};
+  document.getElementById('perimInvited').onclick=function(){
+    var nl=String.fromCharCode(10);
+    perimout.textContent=
+      'SIGN: read and honored — the warning was never for you'+nl+
+      'ALLOW: invited or consenting; welcome to the island'+nl+
+      'Treasure exposed: never. Telemetry: counts only.';};
 })();
 </script>
 </body>
