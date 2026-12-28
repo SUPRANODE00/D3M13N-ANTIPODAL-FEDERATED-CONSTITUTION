@@ -270,6 +270,60 @@ everything inside it; holders below depth may verify, not read.</div>
   irrevocable · BELIEF sovereign, disclosure only by consent ·
   floor prevails · Z=0</p>
 
+  <h2>Accession — Union-in-Detachment</h2>
+  <p>Whoever wishes to migrate into, or retain potential citizenship
+  under, this symbolic constitution may sign the accession contract
+  and extend their umbrella into it — partnered with the origin of
+  their birth jurisdiction State, never renouncing it. Bound by the
+  constitution; detached and confidential in identity.</p>
+  <div class="grid">
+    <div class="card"><b>Migrate or Retain</b><br>Two paths, one
+      contract, one rights floor: arrive and extend the umbrella
+      inward, or sign to retain potential across epochs and
+      absence. Free, 18+ only, no belief or orthodoxy test.</div>
+    <div class="card"><b>Partnered Origin</b><br>Your birth
+      jurisdiction State — supplied by you, never guessed — is
+      bound and partnered, not replaced. Accession renounces
+      nothing and speaks for no government.</div>
+    <div class="card"><b>Confidential by Construction</b><br>A
+      handle suffices; legal name is optional and sealed. The
+      registry publishes counts only — count the lanterns, never
+      the crew. No compelled disclosure, per <em>NAACP v.
+      Alabama</em> and <em>Bonta</em>.</div>
+    <div class="card"><b>Contract Identifier</b><br>Every contract
+      carries an identifier variable for confirmation of service:
+      <span class="chain">AFC-ACC-&lt;epoch&gt;-&lt;seq&gt;-&lt;check&gt;</span>
+      The check derives from a hash commitment plus a private
+      salt. Present ID + commitment; receive yes or no. No name
+      is consulted.</div>
+    <div class="card"><b>Withdrawal</b><br>Unilateral, immediate,
+      free. Identity purged; only an anonymous commitment
+      tombstone remains. What accession never held, withdrawal
+      cannot lose.</div>
+    <div class="card"><b>Honest Boundary</b><br>Symbolic
+      constitution membership in a private voluntary association
+      only. It does not confer, replace, or alter U.S. or state
+      citizenship, immigration status, passports, or government
+      recognition.</div>
+  </div>
+  <div class="panel">
+    <label>Synthetic handle (simulation only — nothing stored,
+      nothing sent)</label><br>
+    <input id="acchandle" type="text" value="synthetic-node-4179"
+      style="width:100%;background:#111;color:#f2ead8;border:1px solid #2a2a2a;border-radius:6px;padding:.5rem">
+    <label>Path:
+      <select id="accpath" style="background:#111;color:#f2ead8">
+        <option value="migration">migration</option>
+        <option value="retention">retention</option>
+      </select></label><br>
+    <button id="accsign">Simulate signing</button>
+    <div id="accout" style="font-family:ui-monospace,monospace;font-size:.88rem;white-space:pre-wrap;margin-top:1rem">Simulated. The real contract is signed on paper or in the
+private seed — never in this tab, never sent anywhere.</div>
+  </div>
+  <p class="chain">symbol → ALife → dialect → binary · ACCESSION
+  handle, path, partnered origin · disclosure=NONE_COMPELLED ·
+  commitment, not identity · Z=0</p>
+
   <h2>Loop 5 — The Final Equilibrium</h2>
   <p>Government and adversary, database and citizen, pole and duplicated
   pole, node and minus twin: the constitution binds each pair so that
@@ -377,6 +431,19 @@ everything inside it; holders below depth may verify, not read.</div>
     if(!folded){lout.textContent='Fold first, then tamper.';return;}
     folded.msg='objectives altered';
     lout.textContent='One layer altered in simulation. Now verify: the seal will not match.';};
+  var accout=document.getElementById('accout');
+  document.getElementById('accsign').onclick=function(){
+    var handle=document.getElementById('acchandle').value.trim()||'synthetic-node';
+    var path=document.getElementById('accpath').value;
+    var commit=seal('accession|'+handle+'|'+path+'|epoch1|seq1')+
+               seal('salt-sealed|'+handle);
+    var check=commit.slice(0,4).toUpperCase();
+    accout.textContent='Contract ID: AFC-ACC-1-000001-'+check+
+      '\nPath: '+path+' · fee: 0 · state: signed (simulated)'+
+      '\nCommitment: '+commit+'… (identity: not in the hash)'+
+      '\nConfirmation of service: present ID + commitment, receive yes/no.'+
+      '\nNothing stored, nothing sent. Symbolic membership only — '+
+      'no government citizenship conferred or altered.';};
 })();
 </script>
 </body>
